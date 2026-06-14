@@ -1,0 +1,263 @@
+[gd_scene format=3 uid="uid://c4u8m2nkbw7dm"]
+
+[ext_resource type="Script" uid="uid://c5vq5msavxkym" path="res://scripts/DialogSystem.gd" id="1_4uc3s"]
+[ext_resource type="Texture2D" uid="uid://bndikrb0d0h3l" path="res://sprites/awdadawawds.png" id="1_5wlj5"]
+[ext_resource type="Texture2D" uid="uid://cg3twqy2nvgc7" path="res://sprites/Petuh1.png" id="1_w7j6r"]
+[ext_resource type="Animation" uid="uid://b53fttyb7a2af" path="res://avatar.res" id="2_rxi5t"]
+[ext_resource type="Texture2D" uid="uid://d0ooybg8aldf2" path="res://sprites/awdadawawds — копия.png" id="2_w7j6r"]
+[ext_resource type="Script" uid="uid://bcyfktfbcsirj" path="res://dialog_text.gd" id="6_37fld"]
+
+[sub_resource type="Animation" id="Animation_feqas"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Panel/TopBar:position:y")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [-195.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Panel/BottomBar:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [659.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Panel/Avatar:position:x")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [991.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Panel/Avatar:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_rxi5t"]
+resource_name = "idle"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Panel/BottomBar:position:y")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [499.295]
+}
+
+[sub_resource type="Animation" id="Animation_7voku"]
+resource_name = "show"
+length = 0.8
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Panel/TopBar:position:y")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [-195.0, -35.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Panel/BottomBar:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [659.0, 499.295]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Panel/Avatar:position:x")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.56666666),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [1350.0, 991.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_5wlj5"]
+_data = {
+&"RESET": SubResource("Animation_feqas"),
+&"avatar": ExtResource("2_rxi5t"),
+&"idle": SubResource("Animation_rxi5t"),
+&"show": SubResource("Animation_7voku")
+}
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4uc3s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_w7j6r")
+}],
+"loop": true,
+"name": &"Petuh",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 4.0,
+"texture": ExtResource("1_5wlj5")
+}, {
+"duration": 2.0,
+"texture": ExtResource("2_w7j6r")
+}],
+"loop": true,
+"name": &"Sanya",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="LabelSettings" id="LabelSettings_4uc3s"]
+font_size = 50
+
+[sub_resource type="Animation" id="Animation_37fld"]
+resource_name = "avatar"
+length = 6.8669
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Panel/Avatar:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 4, 6.8667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.23561944901923448, -0.23561944901923448, 0.23561944901923448]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_3kgf7"]
+_data = {
+&"avatar": SubResource("Animation_37fld")
+}
+
+[sub_resource type="Animation" id="Animation_3kgf7"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Panel/DialogText:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(13, 537)]
+}
+
+[sub_resource type="Animation" id="Animation_utfmx"]
+resource_name = "text"
+length = 5.3333335
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Panel/DialogText:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.3, 2.2333333, 3.5333333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(13, 537), Vector2(3.315, 531.41), Vector2(3.315, 531.41), Vector2(13, 537)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_hyg80"]
+_data = {
+&"RESET": SubResource("Animation_3kgf7"),
+&"text": SubResource("Animation_utfmx")
+}
+
+[node name="DialogSystem" type="CanvasLayer" unique_id=2071347203]
+script = ExtResource("1_4uc3s")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2138778571]
+libraries/ = SubResource("AnimationLibrary_5wlj5")
+autoplay = &"avatar"
+
+[node name="Panel" type="Control" parent="." unique_id=1592393744]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="BottomBar" type="ColorRect" parent="Panel" unique_id=1786924497]
+layout_mode = 0
+offset_left = -14.0
+offset_top = 659.0
+offset_right = 1169.0
+offset_bottom = 852.9999
+color = Color(0, 0, 0, 1)
+
+[node name="TopBar" type="ColorRect" parent="Panel" unique_id=170445482]
+layout_mode = 0
+offset_left = -7.0
+offset_top = -195.0
+offset_right = 1176.0
+offset_bottom = -1.0
+color = Color(0, 0, 0, 1)
+
+[node name="Avatar" type="AnimatedSprite2D" parent="Panel" unique_id=236773680]
+position = Vector2(991, 335)
+scale = Vector2(0.7200025, 0.67999935)
+sprite_frames = SubResource("SpriteFrames_4uc3s")
+animation = &"Petuh"
+
+[node name="DialogText" type="Label" parent="Panel" unique_id=342435024]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 537.0
+offset_right = 467.0
+offset_bottom = 606.0
+text = "dadwaddwadaadw"
+label_settings = SubResource("LabelSettings_4uc3s")
+script = ExtResource("6_37fld")
+
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="." unique_id=2066067555]
+libraries/ = SubResource("AnimationLibrary_3kgf7")
+
+[node name="AnimationPlayer3" type="AnimationPlayer" parent="." unique_id=1364255280]
+libraries/ = SubResource("AnimationLibrary_hyg80")

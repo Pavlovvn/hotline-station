@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://o47w3i2xjxws"]
+
+[ext_resource type="Script" uid="uid://bp4o2r8dro3m3" path="res://scripts/player.gd" id="1_rdx4y"]
+[ext_resource type="Texture2D" uid="uid://drptt2ln2h1ld" path="res://sprites/SanyaWalkUnarmed.png" id="2_rdx4y"]
+[ext_resource type="Texture2D" uid="uid://boed5bku6lop5" path="res://sprites/SanyaWalkUnarmed2.png" id="3_2c4n1"]
+[ext_resource type="Texture2D" uid="uid://c51di58qiijdl" path="res://sprites/SanyaWalkUnarmed3.png" id="4_oo3uv"]
+[ext_resource type="Texture2D" uid="uid://cpp13rt8oa66j" path="res://sprites/SanyaWalkUnarmed4.png" id="5_30gqm"]
+[ext_resource type="Texture2D" uid="uid://bodlq8hfduclk" path="res://sprites/SanyaWalkUnarmed5.png" id="6_hvqk4"]
+[ext_resource type="Texture2D" uid="uid://bcoiaoa7tmmie" path="res://sprites/SanyaWalkUnarmed6.png" id="7_b6byk"]
+[ext_resource type="Texture2D" uid="uid://doukilemmvho4" path="res://sprites/SanyaWalkUnarmed7.png" id="8_6barq"]
+[ext_resource type="Texture2D" uid="uid://bfjdtaighkgna" path="res://sprites/SanyaWalkUnarmed8.png" id="9_agiw0"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wv1mm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_rdx4y")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 0.6,
+"texture": ExtResource("3_2c4n1")
+}, {
+"duration": 0.6,
+"texture": ExtResource("4_oo3uv")
+}, {
+"duration": 0.6,
+"texture": ExtResource("5_30gqm")
+}, {
+"duration": 0.6,
+"texture": ExtResource("6_hvqk4")
+}, {
+"duration": 0.6,
+"texture": ExtResource("7_b6byk")
+}, {
+"duration": 0.6,
+"texture": ExtResource("8_6barq")
+}, {
+"duration": 0.6,
+"texture": ExtResource("9_agiw0")
+}],
+"loop": true,
+"name": &"walk_unarmed",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rdx4y"]
+size = Vector2(32, 32)
+
+[node name="Player" type="CharacterBody2D" unique_id=1883568135]
+scale = Vector2(1.5647585, 1.4805733)
+collision_mask = 0
+script = ExtResource("1_rdx4y")
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=1224011591]
+scale = Vector2(1.3605394, 1.3363351)
+sprite_frames = SubResource("SpriteFrames_wv1mm")
+animation = &"idle"
+
+[node name="Muzzle" type="Marker2D" parent="." unique_id=1982707762]
+position = Vector2(26, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=122497837]
+shape = SubResource("RectangleShape2D_rdx4y")

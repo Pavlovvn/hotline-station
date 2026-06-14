@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://tolk2qnm7xts"]
+
+[ext_resource type="Script" uid="uid://d3vce86jtksrx" path="res://scripts/DialogueUI.gd" id="1_kp46k"]
+[ext_resource type="Script" uid="uid://baasb5xo4j3mv" path="res://scripts/Conversation.gd" id="2_oi3j2"]
+
+[node name="Control" type="Control" unique_id=1935081188]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kp46k")
+
+[node name="Conversation" type="Node" parent="." unique_id=749754747]
+script = ExtResource("2_oi3j2")

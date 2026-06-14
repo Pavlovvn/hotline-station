@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://bgnuswjqitra0"]
+
+[ext_resource type="Script" uid="uid://0p3v64rb58yh" path="res://enemypatroll.gd" id="1_4ytdo"]
+[ext_resource type="Texture2D" uid="uid://c6ktibql348kp" path="res://sprites/sprGuardWalkShotgun.png" id="1_bgoco"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bgoco"]
+size = Vector2(48, 34)
+
+[sub_resource type="Gradient" id="Gradient_bgoco"]
+offsets = PackedFloat32Array(0.036, 0.992)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_4ytdo"]
+gradient = SubResource("Gradient_bgoco")
+
+[node name="EnemyPatrol" type="CharacterBody2D" unique_id=707367057]
+scale = Vector2(0.6543679, 0.6543679)
+script = ExtResource("1_4ytdo")
+
+[node name="SprGuardWalkShotgun" type="Sprite2D" parent="." unique_id=613194607]
+position = Vector2(16, -1)
+texture = ExtResource("1_bgoco")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1162628945]
+position = Vector2(2, 0)
+shape = SubResource("RectangleShape2D_bgoco")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1596926449]
+position = Vector2(148, 0.5)
+scale = Vector2(1, 33)
+range_item_cull_mask = 13
+texture = SubResource("GradientTexture1D_4ytdo")

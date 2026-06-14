@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://tqeplllue574"]
+
+[ext_resource type="Script" uid="uid://cj6uq2u8leqnr" path="res://scripts/enemy/enemy.gd" id="1_a5max"]
+[ext_resource type="Texture2D" uid="uid://b0sbm7efmcatq" path="res://sprites/enemy_dead_bullet.png" id="1_n33bj"]
+[ext_resource type="Texture2D" uid="uid://bpbr41epnnq3y" path="res://sprites/player.png" id="2_a5max"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5d20e"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_n33bj")
+}],
+"loop": true,
+"name": &"dead_bullet",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_a5max")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n33bj"]
+size = Vector2(32, 32)
+
+[node name="Enemy" type="RigidBody2D" unique_id=1166541819]
+collision_mask = 0
+gravity_scale = 0.0
+linear_damp = 2.0
+script = ExtResource("1_a5max")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1451867302]
+sprite_frames = SubResource("SpriteFrames_5d20e")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=846737346]
+shape = SubResource("RectangleShape2D_n33bj")

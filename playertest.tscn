@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://6828vnr1r3pf"]
+
+[ext_resource type="Script" uid="uid://bmes2kt6ohxi" path="res://playertest.gd" id="1_38e0k"]
+[ext_resource type="Texture2D" uid="uid://boed5bku6lop5" path="res://sprites/SanyaWalkUnarmed2.png" id="1_qotny"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_38e0k"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_qotny")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qotny"]
+size = Vector2(14, 24)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=141231198]
+script = ExtResource("1_38e0k")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1976847621]
+sprite_frames = SubResource("SpriteFrames_38e0k")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=241671036]
+position = Vector2(-2, 0)
+shape = SubResource("RectangleShape2D_qotny")

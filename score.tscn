@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://0d6kwr781ca7"]
+
+[ext_resource type="Shader" uid="uid://c4tndgkynjl6j" path="res://son.gdshader" id="1_ceanc"]
+[ext_resource type="Texture2D" uid="uid://iito3r1ngmnh" path="res://sprites/sprSON.png" id="2_vfhx4"]
+[ext_resource type="PackedScene" uid="uid://cmh177uvie5pw" path="res://background.tscn" id="4_3u2p1"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_3u2p1"]
+shader = ExtResource("1_ceanc")
+shader_parameter/speed = 0.10000000149012
+
+[node name="Node2D" type="Node2D" unique_id=2017810774]
+
+[node name="SprSon" type="Sprite2D" parent="." unique_id=2051240612]
+z_index = -5
+material = SubResource("ShaderMaterial_3u2p1")
+position = Vector2(556, 318)
+scale = Vector2(2.33125, 2.33125)
+texture = ExtResource("2_vfhx4")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=307239578]
+position = Vector2(576, 324)
+
+[node name="background" parent="Camera2D" unique_id=1172375897 instance=ExtResource("4_3u2p1")]
+position = Vector2(-215, -315)

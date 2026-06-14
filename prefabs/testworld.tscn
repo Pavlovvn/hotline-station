@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://djb2i3e32k71u"]
+
+[ext_resource type="PackedScene" uid="uid://o47w3i2xjxws" path="res://prefabs/player/player.tscn" id="1_hgnnc"]
+[ext_resource type="PackedScene" uid="uid://tqeplllue574" path="res://prefabs/enemy/enemy.tscn" id="2_63lxp"]
+[ext_resource type="Script" uid="uid://ht7xguca3j2n" path="res://prefabs/test.gd" id="4_bg4oc"]
+[ext_resource type="PackedScene" uid="uid://d4iws37gr6x2c" path="res://door.tscn" id="4_kvq3b"]
+
+[node name="Node2D" type="Node2D" unique_id=160443761]
+
+[node name="player" parent="." unique_id=1697712152 instance=ExtResource("1_hgnnc")]
+position = Vector2(95, 115)
+collision_mask = 1
+speed = 250.0
+
+[node name="Enemy" parent="." unique_id=1166541819 instance=ExtResource("2_63lxp")]
+position = Vector2(335, 130)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1308124682]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2043510049]
+z_index = -10
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(29.360003, 16.439999)
+script = ExtResource("4_bg4oc")
+speed = 0.01
+
+[node name="Door" parent="." unique_id=1456120312 instance=ExtResource("4_kvq3b")]
+position = Vector2(166, 115)

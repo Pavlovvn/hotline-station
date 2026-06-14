@@ -1,0 +1,22 @@
+[
+	{
+		"avatar": "Sanya",
+		"text": "Привет! Как дела?",
+		"camera_marker": "marker_sanya"
+	},
+	{
+		"avatar": "Petuh",
+		"text": "Здорово, Саня! Всё отлично.",
+		"camera_marker": "marker_petuh"
+	},
+	{
+		"avatar": "Sanya",
+		"text": "Ты готов к приключениям?",
+		"camera_marker": "marker_sanya"
+	},
+	{
+		"avatar": "Petuh",
+		"text": "Конечно! Погнали!",
+		"camera_marker": "marker_petuh"
+	}
+]
