@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://i0sd8syue8k8"]
+
+[ext_resource type="Shader" uid="uid://dnge5nx538ssb" path="res://sprites/score_screen.gdshader" id="1_01u1y"]
+
+[sub_resource type="Gradient" id="Gradient_atoo4"]
+offsets = PackedFloat32Array(0, 0.3448276, 0.7284483, 1)
+colors = PackedColorArray(0.75794566, 0.37573272, 0.121720366, 1, 0.87058824, 0.6627451, 0, 1, 0.99999994, 0.2017743, 0.13844702, 1, 0.75686276, 0.3764706, 0.12156863, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_qahvl"]
+gradient = SubResource("Gradient_atoo4")
+
+[resource]
+shader = ExtResource("1_01u1y")
+shader_parameter/speed = 0.05
+shader_parameter/gradient = SubResource("GradientTexture1D_qahvl")

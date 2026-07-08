@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://w7y1d4ec4bbs"]
+
+[ext_resource type="PackedScene" uid="uid://b82cdeb0h5a41" path="res://car.tscn" id="1_mm4vn"]
+[ext_resource type="Script" uid="uid://bxqaetc34eipo" path="res://testre.gd" id="1_ra6dd"]
+[ext_resource type="PackedScene" uid="uid://6828vnr1r3pf" path="res://playertest.tscn" id="2_ra6dd"]
+
+[node name="Node2D" type="Node2D" unique_id=242707694]
+script = ExtResource("1_ra6dd")
+
+[node name="CharacterBody2D" parent="." unique_id=141231198 instance=ExtResource("2_ra6dd")]
+position = Vector2(293, 405)
+
+[node name="StaticBody2D" parent="." unique_id=2100567307 instance=ExtResource("1_mm4vn")]
+position = Vector2(312, 518)

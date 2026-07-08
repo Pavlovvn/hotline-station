@@ -1,0 +1,184 @@
+[gd_scene format=3 uid="uid://bpha1bql2olp6"]
+
+[ext_resource type="Texture2D" uid="uid://bcna5sj7e16si" path="res://sprites/lol.png" id="1_7byvd"]
+[ext_resource type="Script" uid="uid://dnuacqqw0oxev" path="res://score_screen.gd" id="1_joumd"]
+[ext_resource type="Material" uid="uid://i0sd8syue8k8" path="res://sprites/score_screen.tres" id="2_3r2db"]
+[ext_resource type="Texture2D" uid="uid://c2k3rwf4exttf" path="res://sprites/sprHotlineSun.png" id="2_juxjb"]
+[ext_resource type="FontFile" uid="uid://bvlqibfb3laff" path="res://justice.ttf" id="4_cyy7t"]
+[ext_resource type="FontFile" uid="uid://gocev8wg775e" path="res://justicesolid.ttf" id="6_k5arm"]
+[ext_resource type="AudioStream" uid="uid://cxt74pit67pvb" path="res://sprites/sndPunch.wav" id="6_wnftq"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_joumd"]
+font = ExtResource("4_cyy7t")
+font_size = 100
+
+[sub_resource type="LabelSettings" id="LabelSettings_wnftq"]
+font = ExtResource("6_k5arm")
+font_size = 28
+font_color = Color(0.71907645, 0.71907645, 0.71907645, 1)
+
+[sub_resource type="Animation" id="Animation_cyy7t"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SprHotlineSun:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(572, 326)]
+}
+
+[sub_resource type="Animation" id="Animation_wnftq"]
+resource_name = "bounce_loop"
+length = 16.966667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SprHotlineSun:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 4.866667, 7.294187, 15.666667),
+"transitions": PackedFloat32Array(2.219139, 1.0717736, 1.0717736, 9.849129),
+"update": 0,
+"values": [Vector2(572, 380.235), Vector2(572, 402.1), Vector2(572, 407.505), Vector2(572, 380.235)]
+}
+
+[sub_resource type="Animation" id="Animation_joumd"]
+resource_name = "rise"
+length = 2.9666667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SprHotlineSun:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2.5),
+"transitions": PackedFloat32Array(0.46651635, 0.46651635),
+"update": 0,
+"values": [Vector2(572, 451.14), Vector2(572, 380.235)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_wnftq"]
+_data = {
+&"RESET": SubResource("Animation_cyy7t"),
+&"bounce_loop": SubResource("Animation_wnftq"),
+&"rise": SubResource("Animation_joumd")
+}
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1960502994]
+script = ExtResource("1_joumd")
+
+[node name="Lol" type="Sprite2D" parent="." unique_id=78679758]
+z_index = 2
+position = Vector2(579, 240)
+scale = Vector2(2.4414063, 1)
+texture = ExtResource("1_7byvd")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1646468632]
+offset_right = 1151.0
+offset_bottom = 651.0
+color = Color(0, 0, 0, 1)
+
+[node name="SprHotlineSun" type="Sprite2D" parent="." unique_id=1049500083]
+material = ExtResource("2_3r2db")
+position = Vector2(572, 326)
+scale = Vector2(1.453125, 1.453125)
+texture = ExtResource("2_juxjb")
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=1617262977]
+offset_top = 481.0
+offset_right = 1151.0
+offset_bottom = 651.0
+color = Color(0, 0, 0, 1)
+
+[node name="Control" type="Control" parent="." unique_id=1229387454]
+z_index = 3
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1175.0
+offset_bottom = 690.0
+
+[node name="RankLabel" type="Label" parent="Control" unique_id=1158771945]
+z_index = 3
+layout_mode = 0
+offset_left = 412.0
+offset_top = 466.0
+offset_right = 783.0
+offset_bottom = 609.0
+label_settings = SubResource("LabelSettings_joumd")
+
+[node name="Label2" type="Label" parent="Control" unique_id=1393711370]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 465.0
+offset_right = 367.0
+offset_bottom = 608.0
+text = "grade"
+label_settings = SubResource("LabelSettings_joumd")
+
+[node name="Label" type="Label" parent="Control" unique_id=56516757]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 64.0
+offset_right = 373.0
+offset_bottom = 207.0
+text = "kills"
+label_settings = SubResource("LabelSettings_joumd")
+
+[node name="ScoreLabel" type="Label" parent="Control" unique_id=1427926350]
+layout_mode = 0
+offset_left = 670.0
+offset_top = 65.0
+offset_right = 1036.0
+offset_bottom = 208.0
+text = "score"
+label_settings = SubResource("LabelSettings_joumd")
+
+[node name="Label3" type="Label" parent="Control" unique_id=1769705091]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 197.0
+offset_right = 363.0
+offset_bottom = 340.0
+text = "combo"
+label_settings = SubResource("LabelSettings_joumd")
+
+[node name="ComboLabel" type="Label" parent="Control" unique_id=23714764]
+layout_mode = 0
+offset_left = 670.0
+offset_top = 194.0
+offset_right = 1036.0
+offset_bottom = 337.0
+text = "score"
+label_settings = SubResource("LabelSettings_joumd")
+
+[node name="Label4" type="Label" parent="Control" unique_id=1441194337]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 457.0
+offset_right = 222.0
+offset_bottom = 487.0
+text = "time spent:"
+label_settings = SubResource("LabelSettings_wnftq")
+
+[node name="TimeLabel" type="Label" parent="Control" unique_id=2019665519]
+layout_mode = 0
+offset_left = 220.0
+offset_top = 457.0
+offset_right = 415.0
+offset_bottom = 487.0
+text = "time"
+label_settings = SubResource("LabelSettings_wnftq")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1062767617]
+libraries/ = SubResource("AnimationLibrary_wnftq")
+
+[node name="RankSound" type="AudioStreamPlayer2D" parent="." unique_id=1010090898]
+stream = ExtResource("6_wnftq")

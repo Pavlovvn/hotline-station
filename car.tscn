@@ -6,12 +6,13 @@
 [ext_resource type="Texture2D" uid="uid://p6b1wgag2gf6" path="res://sprites/car2.png" id="4_td361"]
 [ext_resource type="AudioStream" uid="uid://dmke80k06aqk2" path="res://sprites/sndCarClose.wav" id="5_72krn"]
 [ext_resource type="AudioStream" uid="uid://cfetb4xyr4v1h" path="res://sprites/sndCarOpen.wav" id="5_td361"]
+[ext_resource type="Script" uid="uid://daav2nu7ublr2" path="res://trigger_complete_level.gd" id="7_v0hk8"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_td361"]
 size = Vector2(45.161263, 40.64514)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_72krn"]
-size = Vector2(60.806423, 25.32257)
+size = Vector2(60.806423, 5.967745)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_v0hk8"]
 size = Vector2(34.193535, 16.451609)
@@ -20,7 +21,7 @@ size = Vector2(34.193535, 16.451609)
 size = Vector2(28.548376, 18.06451)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lpol0"]
-size = Vector2(35.48385, 37.41934)
+size = Vector2(35.48385, 23.387083)
 
 [sub_resource type="Animation" id="Animation_06lh1"]
 length = 0.001
@@ -142,6 +143,12 @@ _data = {
 &"door_open": SubResource("Animation_td361")
 }
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u5era"]
+size = Vector2(27.741924, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uhg3g"]
+size = Vector2(32.58063, 14.516121)
+
 [node name="StaticBody2D" type="StaticBody2D" unique_id=2100567307]
 scale = Vector2(1.2400007, 1.2400007)
 script = ExtResource("1_uoj53")
@@ -154,7 +161,7 @@ position = Vector2(-30.645144, 11.935474)
 shape = SubResource("RectangleShape2D_td361")
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1257238500]
-position = Vector2(22.822565, 19.919348)
+position = Vector2(22.822565, 29.59676)
 shape = SubResource("RectangleShape2D_72krn")
 
 [node name="CollisionShape2D3" type="CollisionShape2D" parent="." unique_id=171301720]
@@ -168,13 +175,26 @@ shape = SubResource("RectangleShape2D_mjudg")
 [node name="TriggerArea" type="Area2D" parent="." unique_id=46196817]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="TriggerArea" unique_id=805129857]
-position = Vector2(4.0322566, -11.129023)
+position = Vector2(4.0322566, -18.145151)
 shape = SubResource("RectangleShape2D_lpol0")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1690777021]
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=448543852]
 libraries/ = SubResource("AnimationLibrary_72krn")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="." unique_id=1892181595]
+position = Vector2(38.87095, 16.935474)
+shape = SubResource("RectangleShape2D_u5era")
+
+[node name="CollisionShape2D5" type="Area2D" parent="." unique_id=1611610840]
+position = Vector2(2.4193535, 18.709671)
+script = ExtResource("7_v0hk8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CollisionShape2D5" unique_id=22880823]
+position = Vector2(6.2903156, -1.7741947)
+shape = SubResource("RectangleShape2D_uhg3g")
+debug_color = Color(0.76263446, 0.450531, 0.034648556, 0.41960785)
 
 [connection signal="body_entered" from="TriggerArea" to="." method="_on_trigger_area_body_entered"]
 [connection signal="body_exited" from="TriggerArea" to="." method="_on_trigger_area_body_exited"]
