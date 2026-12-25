@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dh65epl3oi88b"]
+
+[ext_resource type="Script" uid="uid://bnviijdtgxfyd" path="res://RainSpawner.gd" id="1_vunri"]
+[ext_resource type="PackedScene" uid="uid://nh1r74vwnu1" path="res://RainSplash.tscn" id="2_848rk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_848rk"]
+size = Vector2(340.5, 294.5)
+
+[node name="RainSpawner" type="Node2D" unique_id=1880215440]
+script = ExtResource("1_vunri")
+rain_scene = ExtResource("2_848rk")
+
+[node name="SpawnArea" type="Area2D" parent="." unique_id=2120872306]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SpawnArea" unique_id=920502193]
+position = Vector2(128.75, 111.75)
+shape = SubResource("RectangleShape2D_848rk")

@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://7w3cpqge2pm1"]
+
+[ext_resource type="Shader" uid="uid://digc4kn7ca0rh" path="res://text_scene.gdshader" id="1_03eul"]
+
+[resource]
+shader = ExtResource("1_03eul")
+shader_parameter/dir = 0.0
+shader_parameter/layer_count = 0.0
+shader_parameter/color1 = Color(1, 1, 1, 1)
+shader_parameter/color2 = Color(1, 0, 0, 1)
+shader_parameter/gradient_bottom = Color(0, 1, 1, 1)

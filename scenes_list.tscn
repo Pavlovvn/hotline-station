@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://c4dd77a3nv0cy"]
+
+[ext_resource type="Script" uid="uid://b3hdsu53hhcn4" path="res://scenes_list.gd" id="1_jk46x"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_2xgca"]
+font_size = 65
+
+[node name="Node2D" type="Node2D" unique_id=112610085]
+script = ExtResource("1_jk46x")
+
+[node name="Label" type="Label" parent="." unique_id=1191411882]
+offset_left = 182.0
+offset_top = 162.0
+offset_right = 436.0
+offset_bottom = 252.0
+text = "SCENES:"
+label_settings = SubResource("LabelSettings_2xgca")
+
+[node name="Button" type="Button" parent="." unique_id=233075558]
+offset_left = 484.0
+offset_top = 196.0
+offset_right = 888.0
+offset_bottom = 227.0
+text = "TESTRE(level with a car to enter and a score screen)"
+
+[node name="Button2" type="Button" parent="." unique_id=245557819]
+offset_left = 484.0
+offset_top = 275.0
+offset_right = 888.0
+offset_bottom = 306.0
+text = "Main menu"
+
+[connection signal="pressed" from="Button" to="." method="_on_testre_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_menu_button_pressed"]

@@ -12,3 +12,10 @@ position = Vector2(293, 405)
 
 [node name="StaticBody2D" parent="." unique_id=2100567307 instance=ExtResource("1_mm4vn")]
 position = Vector2(312, 518)
+
+[node name="Label" type="Label" parent="." unique_id=989980099]
+offset_left = 221.0
+offset_top = 341.0
+offset_right = 419.0
+offset_bottom = 364.0
+text = "Press space to finish level"

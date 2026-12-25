@@ -5,7 +5,11 @@ extends CanvasLayer
 @onready var anim_player = $AnimationPlayer   # если есть
 @onready var anim_player2 = $AnimationPlayer2
 @onready var anim_player3 = $AnimationPlayer3
+@export var light_loshad: PointLight2D
+@export var light_petuh: PointLight2D
+@export var light_owl: PointLight2D
 
+var avatar_lights: Dictionary = {}
 var dialog_data: Array = []
 var current_line: int = 0
 var is_active: bool = false
@@ -16,6 +20,11 @@ signal camera_move_requested(marker_name: String)
 
 func _ready():
 	hide()
+	avatar_lights = {
+		"Loshad": light_loshad,
+		"Petuh": light_petuh,
+		"Owl": light_owl
+	}
 	# Не загружаем JSON автоматически
 
 # --- Загрузка JSON по пути ---
@@ -124,6 +133,13 @@ func update_dialog_line():
 			avatar_sprite.stop()
 	# ... если используется Sprite2D, то меняем текстуру
 	
+	for light in avatar_lights.values():
+		if light:
+			light.enabled = false
+			
+	if avatar_name in avatar_lights and avatar_lights[avatar_name]:
+		avatar_lights[avatar_name].enabled = true
+		
 	# Движение камеры, если указан маркер
 	if camera_marker != "":
 		camera_move_requested.emit(camera_marker)

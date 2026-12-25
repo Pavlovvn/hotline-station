@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://7i4qf7hg76il"]
+
+[ext_resource type="Script" uid="uid://bk87s803blrdd" path="res://sprhouses.gd" id="1_nmcni"]
+[ext_resource type="Texture2D" uid="uid://cgd35ai2o5gov" path="res://sprites/sprHouse1.png" id="2_8xbtl"]
+[ext_resource type="Texture2D" uid="uid://cll6clpw5qp00" path="res://sprites/sprHouse4.png" id="3_7sg47"]
+[ext_resource type="Texture2D" uid="uid://dldr8qfbqe3em" path="res://sprites/sprHouse6.png" id="4_6p2yd"]
+[ext_resource type="Texture2D" uid="uid://cdn6v0j18rt40" path="res://sprites/sprHouse7.png" id="5_sr6bd"]
+[ext_resource type="Texture2D" uid="uid://nm8aeipb37lx" path="res://sprites/sprHouse8.png" id="6_86ptw"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8xbtl"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_8xbtl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_7sg47")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_6p2yd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_sr6bd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_86ptw")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=1905339323]
+
+[node name="Node2D" type="Node2D" parent="." unique_id=470556705]
+position = Vector2(1032, 355)
+scale = Vector2(2.6399999, 2.3200002)
+script = ExtResource("1_nmcni")
+
+[node name="CenterPoint" type="Marker2D" parent="Node2D" unique_id=284028921]
+position = Vector2(-185.60608, 0)
+
+[node name="Building" type="AnimatedSprite2D" parent="Node2D" unique_id=1668481901]
+sprite_frames = SubResource("SpriteFrames_8xbtl")
+frame = 2

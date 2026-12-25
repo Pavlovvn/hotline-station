@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cbqmokxr758yb"]
+
+[ext_resource type="Material" uid="uid://7w3cpqge2pm1" path="res://scene_test.tres" id="1_doe2s"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_mqf46"]
+font_size = 106
+
+[node name="Scene_text" type="Control" unique_id=828735354]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1159.0
+offset_bottom = 680.0
+
+[node name="Label" type="Label" parent="." unique_id=597039966]
+material = ExtResource("1_doe2s")
+layout_mode = 0
+offset_left = 339.0
+offset_top = 233.0
+offset_right = 882.0
+offset_bottom = 379.0
+text = "global.title"
+label_settings = SubResource("LabelSettings_mqf46")

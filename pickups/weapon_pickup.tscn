@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dmsbgbmkqcqsx"]
+
+[ext_resource type="Script" uid="uid://btfun2hawbrk2" path="res://weapon.gd" id="1_ap43w"]
+[ext_resource type="Texture2D" uid="uid://bl6o5nmttsr1m" path="res://sprites/sprM16.png" id="2_ctq4s"]
+[ext_resource type="Script" uid="uid://b71bjgxramud5" path="res://weapon_data.gd" id="2_kwv1x"]
+
+[sub_resource type="Resource" id="Resource_2e5g6"]
+script = ExtResource("2_kwv1x")
+metadata/_custom_type_script = "uid://b71bjgxramud5"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fynt6"]
+size = Vector2(35, 14)
+
+[node name="WeaponPickup" type="Node2D" unique_id=2066902811]
+script = ExtResource("1_ap43w")
+weapon_data = SubResource("Resource_2e5g6")
+show_hint = false
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1322105591]
+texture = ExtResource("2_ctq4s")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2048721292]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2080598632]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_fynt6")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1708052343]

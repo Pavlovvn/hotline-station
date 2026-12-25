@@ -5,10 +5,12 @@
 [ext_resource type="Texture2D" uid="uid://cg3twqy2nvgc7" path="res://sprites/Petuh1.png" id="1_w7j6r"]
 [ext_resource type="Animation" uid="uid://b53fttyb7a2af" path="res://avatar.res" id="2_rxi5t"]
 [ext_resource type="Texture2D" uid="uid://d0ooybg8aldf2" path="res://sprites/awdadawawds — копия.png" id="2_w7j6r"]
+[ext_resource type="Texture2D" uid="uid://bcna5sj7e16si" path="res://sprites/lol.png" id="3_3kgf7"]
+[ext_resource type="Shader" uid="uid://kth517hvn77w" path="res://dialog_screen.gdshader" id="3_utfmx"]
 [ext_resource type="Script" uid="uid://bcyfktfbcsirj" path="res://dialog_text.gd" id="6_37fld"]
 
 [sub_resource type="Animation" id="Animation_feqas"]
-length = 0.001
+length = 4.366667
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -56,6 +58,18 @@ tracks/3/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 0,
 "values": [0.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Panel/ColorRect:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1153.595, 21)]
 }
 
 [sub_resource type="Animation" id="Animation_rxi5t"]
@@ -112,6 +126,18 @@ tracks/2/keys = {
 "update": 0,
 "values": [1350.0, 991.0]
 }
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Panel/ColorRect:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.56666666),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1153.595, 21), Vector2(661.705, 21)]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_5wlj5"]
 _data = {
@@ -120,6 +146,12 @@ _data = {
 &"idle": SubResource("Animation_rxi5t"),
 &"show": SubResource("Animation_7voku")
 }
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hyg80"]
+shader = ExtResource("3_utfmx")
+shader_parameter/color_a = Color(0.98, 0.216, 1, 1)
+shader_parameter/color_b = Color(0.216, 0.612, 1, 1)
+shader_parameter/speed = 1.0
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_4uc3s"]
 animations = [{
@@ -149,7 +181,7 @@ animations = [{
 }]
 
 [sub_resource type="LabelSettings" id="LabelSettings_4uc3s"]
-font_size = 50
+font_size = 37
 
 [sub_resource type="Animation" id="Animation_37fld"]
 resource_name = "avatar"
@@ -223,6 +255,21 @@ layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="Panel" unique_id=79472598]
+material = SubResource("ShaderMaterial_hyg80")
+clip_contents = true
+layout_mode = 0
+offset_left = 1153.595
+offset_top = 21.0
+offset_right = 1714.5969
+offset_bottom = 763.0
+rotation = -0.23037152
+
+[node name="Sprite2D" type="Sprite2D" parent="Panel/ColorRect" unique_id=1265471243]
+position = Vector2(252.98344, 331.5244)
+scale = Vector2(1, 2.6816235)
+texture = ExtResource("3_3kgf7")
 
 [node name="BottomBar" type="ColorRect" parent="Panel" unique_id=1786924497]
 layout_mode = 0

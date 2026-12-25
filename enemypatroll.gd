@@ -29,7 +29,7 @@ var fire_timer: float = 0.0
 
 # Внутренние переменные
 var next_patrol_point: Vector2
-var player: Node2D
+var player: CharacterBody2D
 
 # Состояния
 enum State { PATROL, CHASE, SEARCH, RELOAD }
@@ -167,8 +167,16 @@ func check_vision():
 	if not player or not flashlight:
 		return
 	
+	if not player:
+		print("Игрок не найден!")
+		return
+		
+	if not flashlight:
+		print("Нет фонаря!")
+		return
+		
 	var distance = global_position.distance_to(player.global_position)
-	
+	print("Дистанция: ", distance, " радиус фонаря: ", flashlight.range)
 	# Вне радиуса фонаря
 	if distance > flashlight.range:
 		if state == State.CHASE:
@@ -182,6 +190,7 @@ func check_vision():
 	
 	if result.is_empty():
 		# Видим игрока
+		print("Вижу игрока!")
 		last_seen_position = player.global_position
 		if state != State.CHASE and state != State.RELOAD:
 			# Переходим в преследование, если не перезаряжаемся
@@ -190,6 +199,7 @@ func check_vision():
 		lose_timer = lose_sight_delay  # сбрасываем таймер, пока видим
 	else:
 		# Игрок скрыт
+		print("Не вижу, препятствие: ", result.collider.name)
 		if state == State.CHASE:
 			enter_search_state()
 

@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://dtaf6yx8vqjq8"]
+
+[ext_resource type="Script" uid="uid://b0dfl2d21lbi" path="res://disclaimer.gd" id="1_un4pt"]
+
+[node name="Node2D" type="Node2D" unique_id=171271435]
+script = ExtResource("1_un4pt")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1523461486]
+offset_right = 1308.0
+offset_bottom = 696.0
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="." unique_id=2036018557]
+offset_left = 539.0
+offset_top = 220.0
+offset_right = 638.0
+offset_bottom = 243.0
+text = "DISCLAIMER:"
+
+[node name="Label2" type="Label" parent="." unique_id=1707344687]
+offset_left = 87.0
+offset_top = 288.0
+offset_right = 186.0
+offset_bottom = 311.0
+text = "This is a prototype of a project that I started back in 2024 and wich Im never gonna finish. The basic idea of this \"game\"
+ - a clone of hotline miami written
+in godot. With the lore of space station 13. I am too dumb to finish this project on my own, so I just gonna leave this peace
+of shit here. If you are interested in contributing to this project (writing music, creating sprites, writing code (most likely 
+code written without the help of AI, cause my whole \"prototype\" is a deepseek vibe code shit), etc. feel free to join discord
+in the description of this prototype. The game will be fully free and non commercial, I have already contacted some
+musicians whose tracks already appeared in both hotline miami 1 and 2, and some of them gave me the green light
+to use their music in my \"game\", so if you are interested in participating, please mind the fact, that this whole thing is
+built on enthusiasm, not on money, and other stuff. In this \"prototype\", the next scene will be main menu, with a list of
+scenes I have planned to make as levels, but all I did was the ability to kill enemies with punch, pausing the game, and...
+Thats it! Thank you for your time, have a good day!"
+
+[node name="Button" type="Button" parent="." unique_id=588748515]
+offset_left = 564.0
+offset_top = 597.0
+offset_right = 595.0
+offset_bottom = 628.0
+text = "OK"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

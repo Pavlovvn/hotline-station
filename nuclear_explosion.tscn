@@ -1,0 +1,104 @@
+[gd_scene format=3 uid="uid://jvyn5frtk8js"]
+
+[ext_resource type="Script" uid="uid://ngbj28se12ji" path="res://nuclear_explosion.gd" id="1_77e33"]
+[ext_resource type="Texture2D" uid="uid://edlngbjdo2h0" path="res://sprNuclearSmoke1.png" id="2_xucew"]
+[ext_resource type="Texture2D" uid="uid://dtewf1s5dxmpl" path="res://sprNuclearSmoke2.png" id="3_oqrq1"]
+[ext_resource type="Texture2D" uid="uid://dhjy8xpq8dpkg" path="res://sprNuclearSmoke3.png" id="4_svd2x"]
+[ext_resource type="Texture2D" uid="uid://tsjr5ukjq8hm" path="res://sprNuclearSmoke4.png" id="5_ly07u"]
+[ext_resource type="Texture2D" uid="uid://cgu8igv0hrm41" path="res://sprNuclearSmoke5.png" id="6_j6dbl"]
+
+[sub_resource type="ImageTexture" id="ImageTexture_xucew"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ug7e0"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_77e33"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_uk53m"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_dtpqj"]
+
+[sub_resource type="FontFile" id="FontFile_ug7e0"]
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_77e33"]
+font = SubResource("FontFile_ug7e0")
+font_color = Color(0, 0, 0, 1)
+
+[node name="NuclearExplosion" type="CanvasLayer" unique_id=540470234]
+process_mode = 3
+layer = 100
+script = ExtResource("1_77e33")
+smoke_texture = SubResource("ImageTexture_xucew")
+smoke_frames = Array[Texture2D]([ExtResource("2_xucew"), ExtResource("3_oqrq1"), ExtResource("4_svd2x"), ExtResource("5_ly07u"), ExtResource("6_j6dbl")])
+smoke_hframes = 0
+
+[node name="Background" type="Sprite2D" parent="." unique_id=916206846]
+
+[node name="FlashRect" type="ColorRect" parent="." unique_id=286675359]
+material = SubResource("ShaderMaterial_ug7e0")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="SmokeDisplay" type="Sprite2D" parent="." unique_id=1470727352]
+
+[node name="SmokeFog" type="Sprite2D" parent="." unique_id=937781611]
+
+[node name="NoiseRect" type="ColorRect" parent="." unique_id=1132687321]
+material = SubResource("ShaderMaterial_77e33")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="CircleRect" type="ColorRect" parent="." unique_id=1755791308]
+material = SubResource("ShaderMaterial_uk53m")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="WhiteRect" type="ColorRect" parent="." unique_id=2105796117]
+visible = false
+material = SubResource("ShaderMaterial_dtpqj")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="TextLabel" type="Label" parent="." unique_id=666314675]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Hotline Station"
+label_settings = SubResource("LabelSettings_77e33")
+
+[node name="SmokeViewportA" type="SubViewport" parent="." unique_id=909304453]
+transparent_bg = true
+
+[node name="SmokeViewportB" type="SubViewport" parent="." unique_id=1033596593]
+transparent_bg = true

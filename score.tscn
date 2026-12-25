@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://0d6kwr781ca7"]
 
+[ext_resource type="Texture2D" uid="uid://blenlyy6h7fu7" path="res://sprites/test.png" id="1_3u2p1"]
 [ext_resource type="Shader" uid="uid://c4tndgkynjl6j" path="res://son.gdshader" id="1_ceanc"]
+[ext_resource type="Material" uid="uid://i0sd8syue8k8" path="res://sprites/score_screen.tres" id="1_i4m08"]
 [ext_resource type="Texture2D" uid="uid://iito3r1ngmnh" path="res://sprites/sprSON.png" id="2_vfhx4"]
 [ext_resource type="PackedScene" uid="uid://cmh177uvie5pw" path="res://background.tscn" id="4_3u2p1"]
 
@@ -8,10 +10,25 @@
 shader = ExtResource("1_ceanc")
 shader_parameter/speed = 0.10000000149012
 
+[sub_resource type="LabelSettings" id="LabelSettings_i4m08"]
+font_size = 92
+font_color = Color(0.29803923, 1, 1, 1)
+
 [node name="Node2D" type="Node2D" unique_id=2017810774]
 
+[node name="ColorRect" type="ColorRect" parent="." unique_id=443607228]
+z_index = -4
+material = ExtResource("1_i4m08")
+offset_right = 1185.0
+offset_bottom = 696.0
+
+[node name="Test" type="Sprite2D" parent="." unique_id=2063822430]
+z_index = -1
+position = Vector2(599.00006, 99.000015)
+scale = Vector2(2.3496094, 0.9121093)
+texture = ExtResource("1_3u2p1")
+
 [node name="SprSon" type="Sprite2D" parent="." unique_id=2051240612]
-z_index = -5
 material = SubResource("ShaderMaterial_3u2p1")
 position = Vector2(556, 318)
 scale = Vector2(2.33125, 2.33125)
@@ -22,3 +39,19 @@ position = Vector2(576, 324)
 
 [node name="background" parent="Camera2D" unique_id=1172375897 instance=ExtResource("4_3u2p1")]
 position = Vector2(-215, -315)
+
+[node name="Test2" type="Sprite2D" parent="." unique_id=146979798]
+z_index = -2
+position = Vector2(590, 566.00006)
+rotation = 3.1415927
+scale = Vector2(2.3496094, 0.9121093)
+texture = ExtResource("1_3u2p1")
+
+[node name="Label" type="Label" parent="." unique_id=934806456]
+z_index = 4
+offset_left = 314.0
+offset_top = 207.0
+offset_right = 843.0
+offset_bottom = 333.0
+text = "TEST_SCENE"
+label_settings = SubResource("LabelSettings_i4m08")

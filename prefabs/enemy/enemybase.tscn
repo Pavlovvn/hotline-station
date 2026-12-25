@@ -2,20 +2,36 @@
 
 [ext_resource type="Script" uid="uid://3fwom07o6rk3" path="res://prefabs/enemy/enemybase.gd" id="1_1f6il"]
 [ext_resource type="Texture2D" uid="uid://dpgoxyc7jusjb" path="res://sprites/sprEGangWalkUnarmed_strip — копия.png" id="1_fd8nf"]
+[ext_resource type="Texture2D" uid="uid://csvhclpu3p5t0" path="res://executions/2401005852_preview_gang — копия (28) — копия.png" id="3_jn36h"]
 [ext_resource type="Texture2D" uid="uid://cpxh5347fl0x2" path="res://sprites/sprEGangDeadMachinegun_strip — копия.png" id="3_uh8au"]
+[ext_resource type="Texture2D" uid="uid://bbeohwqwn2hnw" path="res://executions/2401005852_preview_gang — копия (29) — копия.png" id="4_3gdn3"]
 [ext_resource type="Texture2D" uid="uid://oe4emhs5egit" path="res://sprites/sprEGangDeadMachinegun_strip — копия (2).png" id="4_txkg4"]
+[ext_resource type="Texture2D" uid="uid://0fw2gj6auc1y" path="res://sprites/2401005852_preview_gang — копия (27) — копия — копия.png" id="4_vc4a5"]
+[ext_resource type="Texture2D" uid="uid://cymoe4ubyh5tt" path="res://sprites/2401005852_preview_gang — копия (27) — копия — копия — копия.png" id="5_jn36h"]
 [ext_resource type="Texture2D" uid="uid://d1uemkxu7vsa3" path="res://sprites/sprEGangDeadMachinegun_strip — копия (3).png" id="5_o7egk"]
+[ext_resource type="Texture2D" uid="uid://doecp0traury4" path="res://executions/2401005852_preview_gang — копия (30) — копия.png" id="5_tpm1e"]
+[ext_resource type="Texture2D" uid="uid://bll4dhym1d034" path="res://sprites/2401005852_preview_gang — копия (27) — копия — копия — копия — копия.png" id="6_3gdn3"]
 [ext_resource type="Texture2D" uid="uid://be72wgckumxn2" path="res://sprites/sprEGangDeadMachinegun_strip — копия (4).png" id="6_rfkdt"]
 [ext_resource type="Texture2D" uid="uid://cb7fqk4trb152" path="res://sprites/sprEGangDeadMachinegun_strip — копия (5).png" id="7_b5v7l"]
+[ext_resource type="Texture2D" uid="uid://dw0std7w3fq5d" path="res://sprites/2401005852_preview_gang — копия (27) — копия — копия — копия — копия — копия.png" id="7_tpm1e"]
 [ext_resource type="Texture2D" uid="uid://c5xm1sdevmeuu" path="res://sprites/sprEGangDeadMachinegun_strip — копия (6).png" id="8_1cd4n"]
+[ext_resource type="Texture2D" uid="uid://bvoohdewobfqf" path="res://sprites/2401005852_preview_gang — копия (27) — копия — копия — копия — копия — копия — копия.png" id="8_fod6r"]
+[ext_resource type="Texture2D" uid="uid://dltlc3g2ubckc" path="res://sprites/2401005852_preview_gang — копия (27) — копия — копия — копия — копия — копия — копия — копия.png" id="9_n3j8r"]
 [ext_resource type="Texture2D" uid="uid://drplmvarqv3ph" path="res://sprites/sprEGangDeadMachinegun_strip — копия (7).png" id="9_v4tbo"]
+[ext_resource type="Texture2D" uid="uid://oo6vpm3o4p3l" path="res://sprites/2401005852_preview_gang — копия (27) — копия — копия — копия — копия — копия — копия — копия — копия.png" id="10_cnmnw"]
 [ext_resource type="Texture2D" uid="uid://b8t7kp1jtslpb" path="res://sprites/sprEGangDeadShotgun_strip — копия.png" id="10_rfkdt"]
+[ext_resource type="Texture2D" uid="uid://dal2x4j55p0k7" path="res://sprites/2401005852_preview_gang — копия (27) — копия — копия — копия — копия — копия — копия — копия — копия — копия.png" id="11_06pyr"]
 [ext_resource type="Texture2D" uid="uid://b7kkskx2ubw0i" path="res://sprites/sprEGangDeadShotgun_strip — копия (2).png" id="11_b5v7l"]
 [ext_resource type="Texture2D" uid="uid://byfa6ev2dh3mt" path="res://sprites/sprEGangDeadShotgun_strip — копия (3).png" id="12_21xut"]
+[ext_resource type="Texture2D" uid="uid://71cyjditt4l" path="res://sprites/2401005852_preview_gang — копия (27) — копия — копия — копия — копия — копия — копия — копия — копия — копия — копия.png" id="12_sriiu"]
+[ext_resource type="Texture2D" uid="uid://bltyf36s5fpe6" path="res://sprites/2401005852_preview_gang — копия (27) — копия — копия — копия — копия — копия — копия — копия — копия — копия — копия — копия.png" id="13_f0nhh"]
 [ext_resource type="Texture2D" uid="uid://c3ggrqwa8snux" path="res://sprites/sprEGangDeadShotgun_strip — копия (4).png" id="13_wubfi"]
+[ext_resource type="Texture2D" uid="uid://qacnf0fhbuju" path="res://sprites/2401005852_preview_gang — копия (27) — копия — копия — копия — копия — копия — копия — копия — копия — копия — копия — копия — копия.png" id="14_8ttby"]
 [ext_resource type="Texture2D" uid="uid://ci6hp1gqxn6w" path="res://sprites/sprEGangDeadShotgun_strip — копия (5).png" id="14_af5nh"]
+[ext_resource type="Texture2D" uid="uid://ds4ruailopm6e" path="res://sprites/2401005852_preview_gang — копия (27) — копия — копия — копия — копия — копия — копия — копия — копия — копия — копия — копия — копия — копия.png" id="15_e61ca"]
 [ext_resource type="Texture2D" uid="uid://cbhdmupud57t4" path="res://sprites/sprEGangDeadShotgun_strip — копия (6).png" id="15_wi6im"]
 [ext_resource type="Texture2D" uid="uid://6rfi4lsd06jb" path="res://sprites/sprEGangDeadShotgun_strip — копия (7).png" id="16_wubfi"]
+[ext_resource type="Texture2D" uid="uid://bim54dc2ve0oo" path="res://sprites/sprEGangKnockedOut1.png" id="17_af5nh"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_yeehp"]
 animations = [{
@@ -25,6 +41,77 @@ animations = [{
 }],
 "loop": true,
 "name": &"IdleUnarmed",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_jn36h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_3gdn3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_tpm1e")
+}],
+"loop": true,
+"name": &"being_executed",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_vc4a5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_jn36h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_3gdn3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_tpm1e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_fod6r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_n3j8r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_cnmnw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_06pyr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_sriiu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_f0nhh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_8ttby")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_e61ca")
+}],
+"loop": false,
+"name": &"death_finisher",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_21xut")
+}],
+"loop": true,
+"name": &"death_melee1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_rfkdt")
+}],
+"loop": true,
+"name": &"death_melee_2",
 "speed": 5.0
 }, {
 "frames": [{
@@ -138,10 +225,21 @@ animations = [{
 "loop": true,
 "name": &"death_shotgun7",
 "speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_af5nh")
+}],
+"loop": true,
+"name": &"knockout",
+"speed": 5.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_fd8nf"]
 size = Vector2(13, 23)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_af5nh"]
+size = Vector2(223, 136)
 
 [node name="Enemybase" type="CharacterBody2D" unique_id=141583909]
 script = ExtResource("1_1f6il")
@@ -149,7 +247,18 @@ script = ExtResource("1_1f6il")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1676102662]
 sprite_frames = SubResource("SpriteFrames_yeehp")
 animation = &"IdleUnarmed"
+speed_scale = 2.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=546166549]
 position = Vector2(0.5, 0.5)
 shape = SubResource("RectangleShape2D_fd8nf")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=385897310]
+
+[node name="Vision" type="Area2D" parent="." unique_id=883504784]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Vision" unique_id=871710638]
+position = Vector2(101.5, -2)
+shape = SubResource("RectangleShape2D_af5nh")
+
+[node name="RayCast2D" type="RayCast2D" parent="." unique_id=362792960]

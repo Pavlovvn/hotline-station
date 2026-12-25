@@ -1,0 +1,201 @@
+[gd_scene format=3 uid="uid://gulq8pb122xn"]
+
+[ext_resource type="Script" uid="uid://cltejb4uqpidh" path="res://player_nuke_cutscene.gd" id="1_5lowt"]
+[ext_resource type="Texture2D" uid="uid://cf2lifeh8xp8s" path="res://sprites/sanyawalk/SanyaWalkUnarmed.png" id="1_g4vfn"]
+[ext_resource type="Texture2D" uid="uid://epo8sk6y341m" path="res://sprites/legs/Cop_legs1.png" id="1_wyrq3"]
+[ext_resource type="Texture2D" uid="uid://df3fxdp6ck0yq" path="res://sprites/legs/Cop_legs2.png" id="2_qw2sk"]
+[ext_resource type="Texture2D" uid="uid://bn3im0371cov5" path="res://sprites/legs/Cop_legs3.png" id="3_5lowt"]
+[ext_resource type="Texture2D" uid="uid://bfqnmiusohi6u" path="res://sprites/legs/Cop_legs4.png" id="4_jqmcn"]
+[ext_resource type="Texture2D" uid="uid://bf8pxf3qtvker" path="res://sprites/legs/Cop_legs5.png" id="5_dt55p"]
+[ext_resource type="Texture2D" uid="uid://dm0h5jtae278o" path="res://sprites/legs/Cop_legs6.png" id="6_3w66x"]
+[ext_resource type="Texture2D" uid="uid://bs0jf2h5qb3oc" path="res://sprites/legs/Cop_legs7.png" id="7_tmuve"]
+[ext_resource type="Texture2D" uid="uid://b6noatddavnw2" path="res://sprites/legs/Cop_legs8.png" id="8_xeob3"]
+[ext_resource type="Texture2D" uid="uid://skgosor2705u" path="res://sprites/legs/Cop_legs9.png" id="9_elfyy"]
+[ext_resource type="Texture2D" uid="uid://cgtgnjuk161e1" path="res://sprites/legs/Cop_legs10.png" id="10_6mj06"]
+[ext_resource type="Texture2D" uid="uid://ckm0ejeh5y766" path="res://sprites/legs/Cop_legs11.png" id="11_its86"]
+[ext_resource type="Texture2D" uid="uid://bg2txoo5cb7af" path="res://sprites/legs/Cop_legs12.png" id="12_ing2p"]
+[ext_resource type="Texture2D" uid="uid://dbagwexqf3066" path="res://sprites/legs/Cop_legs13.png" id="13_ycxpm"]
+[ext_resource type="Texture2D" uid="uid://dym5ore4vgp0t" path="res://sprites/legs/Cop_legs14.png" id="14_1dq0g"]
+[ext_resource type="Texture2D" uid="uid://c4cycbegepxc8" path="res://sprites/legs/Cop_legs15.png" id="15_32431"]
+[ext_resource type="Texture2D" uid="uid://m3nks0osx4bf" path="res://sprites/legs/Cop_legs16.png" id="16_vtbco"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tigqh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_wyrq3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_qw2sk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_5lowt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_jqmcn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_dt55p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_3w66x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_tmuve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_xeob3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_elfyy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_6mj06")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_its86")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_ing2p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ycxpm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_1dq0g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_32431")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_vtbco")
+}],
+"loop": false,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4vfn"]
+size = Vector2(13, 24)
+
+[sub_resource type="Animation" id="Animation_g4vfn"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position:x")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_qw2sk"]
+resource_name = "turn"
+length = 7.233333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, -3.141592653589793]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position:x")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(3, 4.9666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, -30.31]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_b1ghj"]
+_data = {
+&"RESET": SubResource("Animation_g4vfn"),
+&"turn": SubResource("Animation_qw2sk")
+}
+
+[sub_resource type="Animation" id="Animation_p1s7r"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Legs/LegsSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_b1ghj"]
+resource_name = "turn"
+length = 5.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Legs/LegsSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(2.9, 3, 3.3, 3.6, 3.9, 4.2, 4.5, 4.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0, 1, 2, 3, 4, 5, 6, 7]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_p1s7r"]
+_data = {
+&"RESET": SubResource("Animation_p1s7r"),
+&"turn": SubResource("Animation_b1ghj")
+}
+
+[node name="nuke_player" type="CharacterBody2D" unique_id=1379724033]
+script = ExtResource("1_5lowt")
+
+[node name="Legs" type="Node2D" parent="." unique_id=1321236848]
+
+[node name="LegsSprite" type="AnimatedSprite2D" parent="Legs" unique_id=1018648145]
+sprite_frames = SubResource("SpriteFrames_tigqh")
+animation = &"walk"
+
+[node name="Body" type="Node2D" parent="." unique_id=1394397064]
+
+[node name="BodySprite" type="Sprite2D" parent="Body" unique_id=1235756793]
+texture = ExtResource("1_g4vfn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Body" unique_id=1147393624]
+position = Vector2(-0.5, 0)
+shape = SubResource("RectangleShape2D_g4vfn")
+
+[node name="BodyAnimationPlayer" type="AnimationPlayer" parent="." unique_id=1537421726]
+libraries/ = SubResource("AnimationLibrary_b1ghj")
+
+[node name="LegsAnimationPlayer" type="AnimationPlayer" parent="." unique_id=4072915]
+libraries/ = SubResource("AnimationLibrary_p1s7r")

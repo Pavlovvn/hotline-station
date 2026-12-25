@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://bprid1ej72lyl"]
+
+[ext_resource type="Texture2D" uid="uid://blrx1ci337ck4" path="res://sprites/raindrop1.png" id="1_1fixe"]
+[ext_resource type="Script" uid="uid://cqbuf486d2ecr" path="res://rain_hit.gd" id="1_4lsmh"]
+[ext_resource type="Texture2D" uid="uid://c3u7oqrn2ve8y" path="res://sprites/raindrop2.png" id="2_4lsmh"]
+[ext_resource type="Texture2D" uid="uid://cwlgqicuur6vw" path="res://sprites/raindrop3.png" id="3_lfws3"]
+[ext_resource type="Texture2D" uid="uid://bbmpqh5esr3xg" path="res://sprites/raindrop4.png" id="4_qf02h"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_x86cn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_1fixe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_4lsmh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_lfws3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_qf02h")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=213954701]
+script = ExtResource("1_4lsmh")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1726962960]
+sprite_frames = SubResource("SpriteFrames_x86cn")
+frame = 1
+frame_progress = 0.54648286
+speed_scale = 4.0

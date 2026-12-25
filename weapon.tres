@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="WeaponPickup" format=3 uid="uid://8e7oqxtfeae"]
+
+[ext_resource type="Script" uid="uid://btfun2hawbrk2" path="res://weapon.gd" id="1_3n5x8"]
+
+[resource]
+script = ExtResource("1_3n5x8")

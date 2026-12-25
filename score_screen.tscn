@@ -177,6 +177,15 @@ offset_bottom = 487.0
 text = "time"
 label_settings = SubResource("LabelSettings_wnftq")
 
+[node name="Label5" type="Label" parent="Control" unique_id=1962978255]
+visible = false
+layout_mode = 0
+offset_left = 712.0
+offset_top = 479.0
+offset_right = 796.0
+offset_bottom = 502.0
+text = "ESC to quit"
+
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1062767617]
 libraries/ = SubResource("AnimationLibrary_wnftq")
 

@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://776gyyypt31q"]
+
+[ext_resource type="Texture2D" uid="uid://g3su0omd7ya4" path="res://sprites/sprNickeCrate — копия (2).png" id="1_1rsgv"]
+[ext_resource type="Texture2D" uid="uid://dhdbmcgd308d0" path="res://sprites/sprNickeCrate — копия (3).png" id="2_8yek2"]
+[ext_resource type="Texture2D" uid="uid://dtgaoq5yqqc85" path="res://sprites/sprNickeCrate — копия.png" id="3_hgd7e"]
+
+[node name="Node2D" type="Node2D" unique_id=381105520]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=88728590]
+position = Vector2(576, 324)
+
+[node name="SprNickeCrate—Копия(2)" type="Sprite2D" parent="." unique_id=1463798882]
+position = Vector2(319, 346)
+texture = ExtResource("1_1rsgv")
+
+[node name="SprNickeCrate—Копия(3)" type="Sprite2D" parent="." unique_id=1059506772]
+position = Vector2(318, 347)
+texture = ExtResource("2_8yek2")
+
+[node name="SprNickeCrate—Копия" type="Sprite2D" parent="." unique_id=1294973816]
+visible = false
+position = Vector2(320, 347)
+texture = ExtResource("3_hgd7e")

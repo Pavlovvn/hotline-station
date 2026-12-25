@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="RangedWeaponData" format=3 uid="uid://d1o8pavunhg0c"]
+
+[ext_resource type="Texture2D" uid="uid://bl6o5nmttsr1m" path="res://sprites/sprM16.png" id="1_0k3to"]
+[ext_resource type="Script" uid="uid://bdf6i6rdu8n8m" path="res://ranged_weapon_data.gd" id="1_wqxnj"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0k3to"]
+
+[resource]
+script = ExtResource("1_wqxnj")
+magazine_size = 20
+weapon_name = "M16"
+character_sprite_frames = SubResource("SpriteFrames_0k3to")
+pickup_texture = ExtResource("1_0k3to")
+metadata/_custom_type_script = "uid://bdf6i6rdu8n8m"

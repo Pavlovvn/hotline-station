@@ -2,9 +2,28 @@
 
 [ext_resource type="Script" uid="uid://bmes2kt6ohxi" path="res://playertest.gd" id="1_38e0k"]
 [ext_resource type="Texture2D" uid="uid://boed5bku6lop5" path="res://sprites/SanyaWalkUnarmed2.png" id="1_qotny"]
+[ext_resource type="Texture2D" uid="uid://csytsuvpgvjhr" path="res://sprites/sprSanyaM16.png" id="2_axqjs"]
+[ext_resource type="Texture2D" uid="uid://c51di58qiijdl" path="res://sprites/SanyaWalkUnarmed3.png" id="3_oe4hn"]
+[ext_resource type="Texture2D" uid="uid://nibi4ntv2tmj" path="res://sprSanyaKillBash1.png" id="3_tbp6p"]
+[ext_resource type="Texture2D" uid="uid://cpp13rt8oa66j" path="res://sprites/SanyaWalkUnarmed4.png" id="4_glhin"]
+[ext_resource type="Texture2D" uid="uid://b6c4v7tkk65ew" path="res://sprSanyaKillBash2.png" id="4_hquaj"]
+[ext_resource type="Texture2D" uid="uid://bodlq8hfduclk" path="res://sprites/SanyaWalkUnarmed5.png" id="5_aj1f5"]
+[ext_resource type="Texture2D" uid="uid://di3p1epaadof1" path="res://sprSanyaKillBash3.png" id="5_axqjs"]
+[ext_resource type="Texture2D" uid="uid://bcoiaoa7tmmie" path="res://sprites/SanyaWalkUnarmed6.png" id="6_tbp6p"]
+[ext_resource type="Texture2D" uid="uid://doukilemmvho4" path="res://sprites/SanyaWalkUnarmed7.png" id="7_hquaj"]
+[ext_resource type="Texture2D" uid="uid://bfjdtaighkgna" path="res://sprites/SanyaWalkUnarmed8.png" id="8_axqjs"]
+[ext_resource type="AudioStream" uid="uid://cxt74pit67pvb" path="res://sprites/sndPunch.wav" id="12_hquaj"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_38e0k"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_axqjs")
+}],
+"loop": true,
+"name": &"M16",
+"speed": 5.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": ExtResource("1_qotny")
@@ -12,17 +31,85 @@ animations = [{
 "loop": true,
 "name": &"default",
 "speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_tbp6p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_hquaj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_axqjs")
+}],
+"loop": true,
+"name": &"execution",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_qotny")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_oe4hn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_glhin")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_aj1f5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_tbp6p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_hquaj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_axqjs")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qotny"]
 size = Vector2(14, 24)
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=141231198]
+[sub_resource type="CircleShape2D" id="CircleShape2D_38e0k"]
+radius = 17.029387
+
+[sub_resource type="Animation" id="Animation_oe4hn"]
+resource_name = "new_animation"
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_glhin"]
+_data = {
+&"new_animation": SubResource("Animation_oe4hn")
+}
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=141231198 groups=["player"]]
+collision_layer = 2
+collision_mask = 0
 script = ExtResource("1_38e0k")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1976847621]
 sprite_frames = SubResource("SpriteFrames_38e0k")
+speed_scale = 2.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=241671036]
 position = Vector2(-2, 0)
 shape = SubResource("RectangleShape2D_qotny")
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=639041087]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=1992542712]
+shape = SubResource("CircleShape2D_38e0k")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=718529147]
+libraries/ = SubResource("AnimationLibrary_glhin")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=598689356]
+stream = ExtResource("12_hquaj")
+
+[node name="AudioStreamPlayer2D2" type="AudioStreamPlayer2D" parent="." unique_id=852172613]
+stream = ExtResource("12_hquaj")

@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://go2ujx3xinn6"]
+
+[ext_resource type="Script" uid="uid://c3r7xuihl7afo" path="res://dialog_test.gd" id="1_1580i"]
+[ext_resource type="Script" uid="uid://dnc5vjjxtyvju" path="res://dialouge_draw_test.gd" id="2_vvpux"]
+[ext_resource type="FontFile" uid="uid://batb2flw21pa2" path="res://verdana.ttf" id="3_pfqrn"]
+[ext_resource type="Texture2D" uid="uid://bndikrb0d0h3l" path="res://sprites/awdadawawds.png" id="4_d8o0l"]
+
+[node name="Node2D" type="Node2D" unique_id=544332645 node_paths=PackedStringArray("dialog_ui")]
+script = ExtResource("1_1580i")
+dialog_ui = NodePath("CanvasLayer/DialogUI")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2085820887]
+
+[node name="DialogUI" type="Control" parent="CanvasLayer" unique_id=1882220999]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_vvpux")
+font = ExtResource("3_pfqrn")
+default_sprite = ExtResource("4_d8o0l")

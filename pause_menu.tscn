@@ -1,0 +1,103 @@
+[gd_scene format=3 uid="uid://c6k5n8174ae4f"]
+
+[ext_resource type="Script" uid="uid://bjfxyd4sgp53p" path="res://Pause_menu.gd" id="1_05uyy"]
+[ext_resource type="Shader" uid="uid://3y8fpfp7ykqo" path="res://pause_menu.gdshader" id="1_hdmo1"]
+[ext_resource type="Script" uid="uid://j5qupnqthksu" path="res://RebindButton.gd" id="2_nwcfo"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nwcfo"]
+shader = ExtResource("1_hdmo1")
+
+[node name="PauseLayer" type="CanvasLayer" unique_id=1461208294]
+process_mode = 3
+script = ExtResource("1_05uyy")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1558648414]
+material = SubResource("ShaderMaterial_nwcfo")
+offset_right = 1169.0
+offset_bottom = 660.0
+
+[node name="MainMenu" type="Control" parent="." unique_id=2102799899]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="MainMenu" unique_id=1809038287]
+layout_mode = 0
+offset_left = 760.0
+offset_top = 110.0
+offset_right = 1052.0
+offset_bottom = 483.0
+color = Color(0.14995746, 0.2790481, 0.8211208, 1)
+
+[node name="Resume" type="Button" parent="MainMenu" unique_id=421295627]
+process_mode = 3
+layout_mode = 0
+offset_left = 795.0
+offset_top = 145.0
+offset_right = 910.0
+offset_bottom = 184.0
+disabled = true
+text = "Press esc to resume"
+
+[node name="Rewind" type="Button" parent="MainMenu" unique_id=946946131]
+process_mode = 3
+layout_mode = 0
+offset_left = 795.0
+offset_top = 207.0
+offset_right = 910.0
+offset_bottom = 246.0
+text = "REWIND"
+
+[node name="Config" type="Button" parent="MainMenu" unique_id=631237896]
+process_mode = 3
+layout_mode = 0
+offset_left = 795.0
+offset_top = 273.0
+offset_right = 910.0
+offset_bottom = 312.0
+text = "CONFIG"
+
+[node name="ConfigMenu" type="Control" parent="." unique_id=1742432556]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="ConfigMenu" unique_id=2066219159]
+layout_mode = 0
+offset_left = 760.0
+offset_top = 110.0
+offset_right = 1052.0
+offset_bottom = 483.0
+color = Color(0.14995746, 0.2790481, 0.8211208, 1)
+
+[node name="Attack" type="Button" parent="ConfigMenu" unique_id=1716207663]
+layout_mode = 0
+offset_left = 790.0
+offset_top = 154.0
+offset_right = 858.0
+offset_bottom = 185.0
+text = "ATTACK"
+script = ExtResource("2_nwcfo")
+action_name = "shoot"
+
+[node name="Kill" type="Button" parent="ConfigMenu" unique_id=1525446532]
+layout_mode = 0
+offset_left = 790.0
+offset_top = 212.0
+offset_right = 858.0
+offset_bottom = 243.0
+text = "KILL"
+script = ExtResource("2_nwcfo")
+action_name = "kill"
+
+[node name="Back" type="Button" parent="ConfigMenu" unique_id=1456782655]
+layout_mode = 0
+offset_left = 790.0
+offset_top = 274.0
+offset_right = 858.0
+offset_bottom = 305.0
+text = "BACK"

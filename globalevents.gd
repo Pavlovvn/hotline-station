@@ -6,6 +6,8 @@ signal player_died
 
 var level_state: int = 0
 
+var player_weapon: String = "empty"
+var hands_can_kill: bool = true
 var kills_score: int = 0
 var combo_score: int = 23000
 var level_score: int = 25000

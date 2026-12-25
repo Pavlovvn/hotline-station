@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dqnj8c43sq2cs"]
+
+[ext_resource type="PackedScene" uid="uid://6828vnr1r3pf" path="res://playertest.tscn" id="1_gojnm"]
+[ext_resource type="PackedScene" uid="uid://b82cdeb0h5a41" path="res://car.tscn" id="2_1c2mv"]
+[ext_resource type="PackedScene" uid="uid://c5pumwxnnr0e8" path="res://prefabs/enemy/enemybase.tscn" id="3_f7g2b"]
+[ext_resource type="PackedScene" uid="uid://doiy3tudake88" path="res://another_fucking_door.tscn" id="4_4ptq8"]
+
+[node name="Node2D" type="Node2D" unique_id=1342899315]
+
+[node name="StaticBody2D" parent="." unique_id=2100567307 instance=ExtResource("2_1c2mv")]
+position = Vector2(352, 261)
+
+[node name="Enemybase" parent="." unique_id=141583909 groups=["enemy"] instance=ExtResource("3_f7g2b")]
+position = Vector2(394, 173)
+knockback_force = 200.0
+knockback_duration = 0.01
+knockback_decay = 300.0
+
+[node name="Door" parent="." unique_id=1212918208 instance=ExtResource("4_4ptq8")]
+position = Vector2(341, 121)
+
+[node name="CharacterBody2D" parent="." unique_id=141231198 instance=ExtResource("1_gojnm")]
+position = Vector2(340, 171)
